@@ -5,6 +5,10 @@ GitHub mrayover/food.logger/main is the source of truth. Release implementation 
 82738df; corrected CI/tooling source 5fbd015. Later verification-record commits change
 only documentation; APK/source provenance remains exact in each BUILD_INFO.json.
 
+## Latest owner direction (2026-12-20; documentation only)
+
+Read [docs/ONLINE_FIRST_WORK_PLAN.md](docs/ONLINE_FIRST_WORK_PLAN.md) for the prioritized F1–F4 roadmap: online-only external food discovery, complete portion handling including existing saved foods, scanner reliability, and everyday logging improvements. F1 is the next implementation milestone when authorized. The plan deliberately preserves local personal foods and data, permanent signing, and historical snapshots. The general bundled catalog is to be retired after the documented verification gate; no runtime or version change has been made and no milestone is complete. The verified release baseline below remains unchanged.
+
 ## Ready deliveries
 
 Version 1.0.2 / code 3. Stable release ID: com.foodlogger. Development retains
